@@ -1,0 +1,17 @@
+{
+  "name": "3pl-ansim",
+  "version": "1.0.0",
+  "description": "안심로지스 3PL 물류센터 랜딩페이지",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000",
+    "build": "echo 'Build completed - static files ready'",
+    "dev": "npx http-server -p 3000"
+  },
+  "keywords": ["logistics", "3pl", "fulfillment", "호남권", "물류센터"],
+  "author": "안심로지스",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
